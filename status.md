@@ -1,10 +1,10 @@
 # DYOR Bot Status
 
-Last run: 2026-12-19T01:47:55.161148+00:00
+Last run: 2026-12-19T07:14:19.463233+00:00
 
-- Candidates discovered this run: 50
-- New projects added to watchlist: 0
+- Candidates discovered this run: 57
+- New projects added to watchlist: 5
 - Projects that flipped to LIVE: 0
-- Total projects being tracked: 6625
+- Total projects being tracked: 6630
 
 No errors — discovery ran cleanly. Zero results just means nothing new passed the filter this run.
