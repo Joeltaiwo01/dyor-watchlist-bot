@@ -1,9 +1,9 @@
 # DYOR Bot Status
 
-Last run: 2026-12-31T23:38:40.151040+00:00
+Last run: 2027-01-01T04:00:05.018471+00:00
 
-- Candidates discovered this run: 58
-- New projects added to watchlist: 5
+- Candidates discovered this run: 50
+- New projects added to watchlist: 0
 - Projects that flipped to LIVE: 0
 - Total projects being tracked: 6721
 
